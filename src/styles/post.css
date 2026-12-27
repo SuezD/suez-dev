@@ -179,6 +179,7 @@
 }
 
 .post-content a {
+  color: var(--color-green);
   text-decoration: underline;
   text-underline-offset: 3px;
 }

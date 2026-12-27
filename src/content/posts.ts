@@ -70,6 +70,15 @@ export const posts = Object.entries(rawPosts)
       new Date(a.date).getTime(),
   );
 
+export function formatPostDate(date: string) {
+  return new Intl.DateTimeFormat("en-GB", {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+    timeZone: "UTC",
+  }).format(new Date(date));
+}
+
 export function getPost(slug: string) {
   return posts.find((post) => post.slug === slug);
 }

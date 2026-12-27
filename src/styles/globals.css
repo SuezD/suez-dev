@@ -5,6 +5,7 @@
   --color-muted: #929292;
   --color-border: #272727;
   --color-accent: #34b8f5;
+  --color-green: #22c55e;
   --color-error: red;
 
   /* Layout */
@@ -110,7 +111,7 @@ a:hover {
 }
 
 .status-dot-building {
-  background: #22c55e;
+  background: var(--color-green);
 }
 
 .status-dot-learning {

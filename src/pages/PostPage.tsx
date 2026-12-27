@@ -4,7 +4,7 @@ import { Link, useParams } from "react-router";
 
 import { Footer } from "../components/Footer";
 import { Header } from "../components/Header";
-import { getPost } from "../content/posts";
+import { formatPostDate, getPost } from "../content/posts";
 
 function headingId(value: string) {
   return value
@@ -181,7 +181,7 @@ export function PostPage() {
                 ← home
               </Link>
               <header className="post-header">
-                <time>{post.date}</time>
+                <time dateTime={post.date}>{formatPostDate(post.date)}</time>
 
                 <h1>{post.title}</h1>
 
