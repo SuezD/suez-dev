@@ -2,7 +2,7 @@ import { Link } from "react-router";
 
 import { Footer } from "../components/Footer";
 import { Header } from "../components/Header";
-import { posts } from "../content/posts";
+import { formatPostDate, posts } from "../content/posts";
 
 export function PostCollectionPage() {
   return (
@@ -28,7 +28,7 @@ export function PostCollectionPage() {
               className="archive-item"
               to={`/learn/${post.slug}`}
             >
-              <time>{post.date}</time>
+              <time dateTime={post.date}>{formatPostDate(post.date)}</time>
 
               <div className="archive-item-content">
                 <h2>{post.title}</h2>

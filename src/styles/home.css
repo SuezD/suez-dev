@@ -70,6 +70,7 @@
 }
 
 .cursor {
+  color: var(--color-green);
   display: inline-block;
   margin-left: 0.1em;
   animation: cursor-blink 1s steps(1) infinite;
@@ -374,6 +375,7 @@
 -------------------------------------------------- */
 
 .more-link {
+  color: var(--color-green);
   width: fit-content;
 
   margin-top: 24px;

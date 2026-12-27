@@ -4,7 +4,7 @@ import { AskBar } from "../components/AskBar";
 import { Footer } from "../components/Footer";
 import { Header } from "../components/Header";
 import { Hero } from "../components/Hero";
-import { posts } from "../content/posts";
+import { formatPostDate, posts } from "../content/posts";
 import { Section } from "../components/Section";
 
 import {
@@ -36,7 +36,7 @@ export function HomePage() {
                   to={`/learn/${post.slug}`}
                   key={post.slug}
                 >
-                  <time>{post.date}</time>
+                  <time dateTime={post.date}>{formatPostDate(post.date)}</time>
                   <span>{post.title}</span>
                 </Link>
               ))}
